@@ -1461,6 +1461,13 @@ Featured playlists: `Control Systems`, `Electromagnetic Field Theory`, `Digital 
 Content about: Devices, Repair tutorials \
 Featured playlists: `Not recognizing internal SSD/hard drive`, `SSD Data Recovery`, `Macbook USB port not working`, `usb drive data recovery`, `and much more!`.
 
+[<img align="left" height="94px" width="94px" alt="Channel's avatar" src="https://yt3.googleusercontent.com/ytc/AIdro_l5ZIbBEgwtZgFkpa5rNV02u-8Vx6YggfmL2j0PeAXobTQsCm2wmmfwdUlmilBjHqr4mA=s900-c-k-c0x00ffffff-no-rj"/>](https://www.youtube.com/@BlackRavenAI)
+
+[**Black Raven AI**](https://www.youtube.com/@BlackRavenAI) \
+Content about: Breadboard basics, LED circuits, Circuit Quest tutorials \
+Featured playlists: `Start here: first circuit, breadboard basics & next challenges | Circuit Quest`. \
+<br/>
+
 [🔼 Back to the top](#contents)
 
 ## Competitive Programming
