@@ -1203,6 +1203,12 @@ Content about: Cybersecurity, malware exploration, and virtualization. \
 Featured playlists: `Malware Videos`, `Virtualization Tech Videos`, `YouTube Channel Hijacking Malware`.
 <br/>
 
+[<img align="left" height="94px" width="94px" alt="Channel's avatar" src="https://yt3.googleusercontent.com/caGZ8YuXDtbTMXY3pYHCo98a8Z_lUK6vVDtieZZ2dtoJ1SSXZoczzoQhk2y2vnvJHOprG4fgzA=s900-c-k-c0x00ffffff-no-rj"/>](https://www.youtube.com/@NosisTech)
+
+[**NosisTech**](https://www.youtube.com/@NosisTech) \
+Content about: AI security, MCP security, Networks and firewalls \
+Featured playlists: `MCP Security: The Complete Course`, `Networks and Firewalls for AI Builders`, `Keys: From Zero to Expert (Complete Course)`.
+
 [🔼 Back to the top](#contents)
 
 ## Internet/networking
