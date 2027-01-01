@@ -1206,8 +1206,8 @@ Featured playlists: `Malware Videos`, `Virtualization Tech Videos`, `YouTube Cha
 [<img align="left" height="94px" width="94px" alt="Channel's avatar" src="https://yt3.googleusercontent.com/3YfZSEoQSsZQLoqBendXDve7nK71UaxK_xl8shoMo-PNaQzI-E4oS-VdVUBUgQtOMCiFmpci4ok=s900-c-k-c0x00ffffff-no-rj"/>](https://www.youtube.com/@TheExploitHQ)
 
 [**The Exploit HQ**](https://www.youtube.com/@TheExploitHQ) \
-Content about: Cybersecurity for beginners, networking, daily security news \
-Featured playlists: `Networking for Beginners (2026)`, `Wireshark for Beginners — Free Course`, `Burp Suite for Beginners — Full Course`. \
+Content about: Cybersecurity for beginners, networking, daily security news. \
+Featured playlists: `Networking for Beginners (2026)`, `Wireshark for Beginners — Free Course`, `Burp Suite for Beginners — Full Course`.
 <br/>
 
 [🔼 Back to the top](#contents)
